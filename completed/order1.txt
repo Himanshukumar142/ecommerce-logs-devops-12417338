@@ -1,0 +1,10 @@
+OrderID: 1001, Product: Laptop, Qty: 1
+OrderID: 1002, Product: Mouse, Qty: 2
+OrderID: 1003, Product: Keyboard, Qty: 1
+OrderID: 1004, Product: Headphones, Qty: 1
+OrderID: 1005, Product: Monitor, Qty: 2
+OrderID: 1006, Product: Pendrive, Qty: 3
+OrderID: 1007, Product: Tablet, Qty: 1
+OrderID: 1008, Product: Charger, Qty: 1
+OrderID: 1009, Product: SSD, Qty: 2
+OrderID: 1010, Product: Webcam, Qty: 1
